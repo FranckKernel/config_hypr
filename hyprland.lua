@@ -207,13 +207,15 @@ hl.on("hyprland.start", function()
 
 	local locationBootUpdate = "$HOME/.config/hypr/scripts/get_locations/location_boot_update.sh"
 	-- hl.dsp.exec_cmd("sleep 5 && " .. locationBootUpdate)
-	hl.timer(function()
-		--
-		hl.exec_cmd("nohup " .. locationBootUpdate .. " >/dev/null 2>&1 &")
-	end, {
-		timeout = 5000,
-		type = "oneshot",
-	})
+	if false then
+		hl.timer(function()
+			--
+			hl.exec_cmd("nohup " .. locationBootUpdate .. " >/dev/null 2>&1 &")
+		end, {
+			timeout = 5000,
+			type = "oneshot",
+		})
+	end
 
 	-- -- Doing this to call a lua function is bad. It will cause hang. It's not running async
 	-- local locationBootUpdateLua = require("luaScripts.location_boot_update")
