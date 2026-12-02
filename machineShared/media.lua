@@ -67,6 +67,29 @@ if machine == Machine.Desktop then
 	bind_mpc_volume(altMod .. " + SHIFT", "PRIOR", "+5")
 end
 
+
+if machine == Machine.Mac then
+	-- Block hardware volume keys
+	-- hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
+	-- hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
+
+	-- gu.send_notification("123")
+
+	hl.unbind("XF86AudioLowerVolume")
+	hl.unbind("XF86AudioRaiseVolume")
+
+	-- Volume
+	bind_volume(altMod, "END", "-1")
+	bind_volume(altMod .. " + SHIFT", "END", "-5")
+	bind_volume(altMod, "HOME", "+1")
+	bind_volume(altMod .. " + SHIFT", "HOME", "+5")
+
+	bind_mpc_volume(altMod, "NEXT", "-1")
+	bind_mpc_volume(altMod .. " + SHIFT", "NEXT", "-5")
+	bind_mpc_volume(altMod, "PRIOR", "+1")
+	bind_mpc_volume(altMod .. " + SHIFT", "PRIOR", "+5")
+end
+
 -- =========================================================
 -- Laptop
 -- =========================================================
