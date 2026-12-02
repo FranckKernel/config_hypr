@@ -78,7 +78,7 @@ local env = {
 		os.getenv("HOME") .. "/.cargo/bin",
 		os.getenv("HOME") .. "/.local/bin",
 		os.getenv("HOME") .. "/bin"
-		--
+	--
 	),
 }
 
@@ -509,7 +509,8 @@ hl.bind(altMod .. " + R", hl.dsp.exec_cmd("/home/francois/.config/hypr/scripts/r
 hl.bind(mainModShift .. " + F", hl.dsp.exec_cmd("$HOME/.config/hypr/machine/free_space.sh"))
 hl.bind(
 	mainMod .. " + MINUS",
-	hl.dsp.exec_cmd([[bash -c 'tmux kill-server; tmux setenv -g HYPRLAND_INSTANCE_SIGNATURE "$HYPRLAND_INSTANCE_SIGNATURE"']])
+	hl.dsp.exec_cmd(
+		[[bash -c 'tmux kill-server; tmux setenv -g HYPRLAND_INSTANCE_SIGNATURE "$HYPRLAND_INSTANCE_SIGNATURE"']])
 )
 
 -- Toggle between master and dwindle layouts
@@ -566,6 +567,8 @@ if machine == Machine.Desktop then
 	hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd("~/.config/waybar/waybar_toggle_bottom_desktop.sh"))
 elseif machine == Machine.Laptop then
 	hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd("~/.config/waybar/waybar_toggle_bottom_laptop.sh"))
+elseif machine == Machine.Mac then
+	hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd("~/.config/waybar/waybar_toggle_bottom_mac.sh"))
 end
 
 safe_require("./machineShared/media.lua")
