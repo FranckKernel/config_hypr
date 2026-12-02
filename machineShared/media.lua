@@ -49,8 +49,11 @@ hl.bind(altMod .. " + CTRL + DOWN", hl.dsp.exec_cmd(youtube_controller .. " musi
 
 if machine == Machine.Desktop then
 	-- Block hardware volume keys
-	hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
-	hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
+	-- hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
+	-- hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("echo Blocked > /dev/null"))
+
+	hl.unbind("XF86AudioLowerVolume")
+	hl.unbind("XF86AudioRaiseVolume")
 
 	-- Volume
 	bind_volume(altMod, "END", "-1")
