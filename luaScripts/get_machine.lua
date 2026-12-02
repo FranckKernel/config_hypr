@@ -1,6 +1,7 @@
 local Machine = {
 	Laptop = "Laptop",
 	Desktop = "Desktop",
+	Mac = "Mac",
 	Unknown = "Unknown",
 }
 
@@ -18,6 +19,8 @@ local function get_machine()
 		return Machine.Laptop
 	elseif hostname == "DesktopArchBTW" then
 		return Machine.Desktop
+	elseif hostname == "MacFedora" then
+		return Machine.Mac
 	end
 
 	return Machine.Unknown

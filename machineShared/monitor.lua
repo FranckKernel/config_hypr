@@ -66,6 +66,12 @@ elseif machine == Machine.Laptop then
 		MAIN = "eDP-1",
 		RIGHT = "HDMI-A-1",
 	}
+elseif machine == Machine.Mac then
+	Monitor = {
+		-- LEFT = "DP-1",
+		MAIN = "DP-3",
+		-- RIGHT = "HDMI-A-1",
+	}
 end
 
 hl.monitor({
@@ -164,8 +170,17 @@ elseif machine == Machine.Laptop then
 		scale = 1,
 		transform = 0,
 	})
+elseif machine == Machine.Mac then
+
 elseif machine == Machine.Unknown then
 	-- nothing to do here
+	hl.monitor({
+		output = Monitor.MAIN,
+		mode = "1920x1080@60",
+		position = "0x0",
+		scale = 1,
+		transform = 0,
+	})
 end
 
 for i = 1, 10 do
