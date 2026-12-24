@@ -3,6 +3,8 @@
 MUSIC_PATTERN="chromium"
 VIDEO_PATTERN="firefox"
 
+# notify-send "$@"
+
 # Require first argument
 if [[ $# -lt 1 ]]; then
 	echo "Usage: $0 {music|video} <playerctl command>"

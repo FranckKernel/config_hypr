@@ -95,6 +95,8 @@ hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("PATH", env.PATH)
 
+hl.env("QT_QPA_PLATFORMTHEME", "kde")
+
 gu.print_custom(os.getenv("PATH"))
 
 -------------------
