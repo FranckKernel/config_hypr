@@ -119,6 +119,7 @@ if machine == Machine.Desktop then
 		hl.monitor({
 			output = Monitor.MAIN,
 			mode = "2560x1440@180",
+			-- mode = "2560x1440@60", -- framerate limit for some games
 			position = "0x0",
 			scale = 1,
 			transform = 0,
@@ -171,7 +172,6 @@ elseif machine == Machine.Laptop then
 		transform = 0,
 	})
 elseif machine == Machine.Mac then
-
 elseif machine == Machine.Unknown then
 	-- nothing to do here
 	hl.monitor({
