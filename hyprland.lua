@@ -78,7 +78,7 @@ local env = {
 		os.getenv("HOME") .. "/.cargo/bin",
 		os.getenv("HOME") .. "/.local/bin",
 		os.getenv("HOME") .. "/bin"
-	--
+		--
 	),
 }
 
@@ -97,7 +97,7 @@ hl.env("PATH", env.PATH)
 
 hl.env("QT_QPA_PLATFORMTHEME", "kde")
 
-gu.print_custom(os.getenv("PATH"))
+-- gu.print_custom(os.getenv("PATH"))
 
 -------------------
 ---- AUTOSTART ----
@@ -511,8 +511,7 @@ hl.bind(altMod .. " + R", hl.dsp.exec_cmd("/home/francois/.config/hypr/scripts/r
 hl.bind(mainModShift .. " + F", hl.dsp.exec_cmd("$HOME/.config/hypr/machine/free_space.sh"))
 hl.bind(
 	mainMod .. " + MINUS",
-	hl.dsp.exec_cmd(
-		[[bash -c 'tmux kill-server; tmux setenv -g HYPRLAND_INSTANCE_SIGNATURE "$HYPRLAND_INSTANCE_SIGNATURE"']])
+	hl.dsp.exec_cmd([[bash -c 'tmux kill-server; tmux setenv -g HYPRLAND_INSTANCE_SIGNATURE "$HYPRLAND_INSTANCE_SIGNATURE"']])
 )
 
 -- Toggle between master and dwindle layouts
